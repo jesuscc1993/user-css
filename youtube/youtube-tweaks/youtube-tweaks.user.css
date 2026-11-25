@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           YouTube - Tweaks
 @description    Miscellaneous style overrides for YouTube.
-@version        2026.08.11.17.08
+@version        2026.11.25.17.18
 @author         MetalTxus
 @namespace      https://github.com/jesuscc1993/
 @license        CC BY-SA 4.0
@@ -9,7 +9,7 @@
 
 @var text       duration-font-size         "Video duration font size"       16px
 @var text       duration-spacing           "Video duration spacing"         4px
-@var checkbox   hide-playlist-index        "Hide playlist index"            0
+@var checkbox   hide-playlist-index        "Hide playlist indexes"          0
 @var checkbox   restore-fullscreen-scroll  "Restore fullscreen scroll"      0
 
 ==/UserStyle== */
@@ -18,6 +18,10 @@
     --duration-font-size: duration-font-size;
     --duration-spacing: duration-spacing;
   }
+
+  /*.ytSpecButtonShapeNextOverlay.ytSpecButtonShapeNextFilled {
+    filter: invert(1);
+  }*/
 
   ytd-grid-video-renderer {
     height: 296px;
@@ -54,6 +58,9 @@
   if (hide-playlist-index) {
     .ytd-playlist-panel-renderer.index-message-wrapper {
       display: none;
+    }
+    #index-container #index {
+      opacity: 0;
     }
   }
 
