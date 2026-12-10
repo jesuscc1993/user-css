@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Discord - Customization
 @description    Provides some extra customization options for Discord.
-@version        2026.11.14.10.45
+@version        2026.12.10.20.10
 @author         MetalTxus
 @namespace      https://github.com/jesuscc1993/
 @license        CC BY-SA 4.0
@@ -157,8 +157,7 @@
   /* avatars */
   html when not (@avatar-scale = unset) {
     [class*="messageListItem"] img[class*="avatar"] {
-      transform: scale(var(--avatar-scale)) !important;
-      margin-top: 8px;
+      transform: scale(var(--avatar-scale)) translateY(4px) !important
     }
   }
 
