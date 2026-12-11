@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Twitter - Tweaks
 @description    Miscellaneous style overrides for Twitter. May require the "Control Panel for Twitter" extension to display properly.
-@version        2026.08.11.19.13
+@version        2026.12.11.19.47
 @author         MetalTxus
 @namespace      https://github.com/jesuscc1993/
 @license        CC BY-SA 4.0
@@ -115,10 +115,15 @@
   }
 }
 
-@-moz-document regexp("https:\/\/x\.com.*?headerless=1") {
+@-moz-document regexp("https:\/\/x\.com.*headerless=1.*") {
   /* hide header */
-  .css-175oi2r:nth-child(1) > div > div:nth-child(3) > div > div > div:first-child {
-    display: none;
+  div:has(> a[href*="/header_photo"]) {
+    > :nth-child(0),
+    > :nth-child(2),
+    > :nth-child(3),
+    > :nth-child(4) {
+      display: none;
+    }
   }
 }
 
