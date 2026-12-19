@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           YouTube - Tweaks
 @description    Miscellaneous style overrides for YouTube.
-@version        2026.11.25.17.18
+@version        2026.12.19.23.20
 @author         MetalTxus
 @namespace      https://github.com/jesuscc1993/
 @license        CC BY-SA 4.0
@@ -89,13 +89,6 @@
     }
   }
 
-  /* menu items */
-  ytd-guide-section-renderer:first-child,
-  ytd-guide-section-renderer:has(> * > * > .ysm-group-popup-in-list),
-  ytd-guide-section-renderer:has([href="/premium"]) {
-    display: none !important;
-  }
-
   /* extensions */
   .ryd-tooltip,
   .ryd-premium-teaser,
@@ -103,6 +96,12 @@
   .ytp-right-controls #startSegmentButton {
     display: none !important;
   }
+
+  .ytd-guide-section-renderer:has(> .open-manager-collection),
+  .ytd-guide-collapsible-section-entry-renderer:has(> [title="Deck"]) {
+    display: none !important;
+  }
+  /* */
 
   [aria-label="Dislike this video"] #text {
     margin-left: 6px;
