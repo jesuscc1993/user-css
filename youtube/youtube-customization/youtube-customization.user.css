@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           YouTube - Customization
 @description    Provides some extra customization options for YouTube.
-@version        2026.10.27.12.09
+@version        2026.12.19.23.29
 @author         MetalTxus
 @namespace      https://github.com/jesuscc1993/
 @license        CC BY-SA 4.0
@@ -438,7 +438,8 @@
       }
     }
 
-    #sections ytd-guide-section-renderer:nth-child(1) > * > ytd-guide-entry-renderer:nth-child(2) {
+    ytd-guide-section-renderer > * > ytd-guide-entry-renderer:nth-child(2),
+    .ytd-mini-guide-entry-renderer[href="/shorts/"] {
       display: none !important;
     }
   }
